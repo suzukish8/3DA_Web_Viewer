@@ -1,0 +1,3188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<QIFDocument versionQIF="3.0.0" idMax="292" xmlns="http://qifstandards.org/xsd/qif3">
+	<QPId>9b033413-ac1e-4c46-aa83-b908794079fd</QPId>
+	<Attributes n="1">
+		<AttributeStr name="_kotem.ProblemDimension" value="Spatial3D" />
+	</Attributes>
+	<Header>
+		<Application>
+			<Name>EVOLVE Design 12.0.6.0 (x64)</Name>
+		</Application>
+	</Header>
+	<StandardsDefinitions n="1">
+		<Standard id="2">
+			<Organization>
+				<StandardsOrganizationEnum>ISO</StandardsOrganizationEnum>
+			</Organization>
+			<Designator>1101</Designator>
+			<Year>2012</Year>
+		</Standard>
+	</StandardsDefinitions>
+	<SoftwareDefinitions n="1">
+		<Software id="1">
+			<VendorName>KOTEM Ltd.</VendorName>
+			<ApplicationName>EVOLVE Design</ApplicationName>
+			<Version>12.0.6.0 (x64)</Version>
+			<URI>file:///D:/Program%20Files/Kotem/EVOLVE%20Design%20v12.0.6.0%20x64/EvolveDesign.dll</URI>
+			<ReferencedStandardIds n="1">
+				<Id>2</Id>
+			</ReferencedStandardIds>
+		</Software>
+	</SoftwareDefinitions>
+	<PreInspectionTraceability>
+		<SecurityClassification>
+			<SecurityClassificationEnum>NONE</SecurityClassificationEnum>
+		</SecurityClassification>
+		<FormalStandardId>2</FormalStandardId>
+		<Attributes n="13">
+			<AttributeBool name="_kotem.ParallelExecution" value="true" />
+			<AttributeBool name="_kotem.SeparateMMCDatums" value="false" />
+			<AttributeStr name="_kotem.DatumHandling" value="OptimizeDatumsGuardingVirtualCondition" />
+			<AttributeBool name="_kotem.MergeUselessDatum" value="false" />
+			<AttributeBool name="_kotem.SimulateMMCDatumByAxis" value="true" />
+			<AttributeBool name="_kotem.AllowNoPointSimultaneous" value="true" />
+			<AttributeBool name="_kotem.UseAlignmentForMeasured2D" value="true" />
+			<AttributeBool name="_kotem.AsmePreferMMBOptimization" value="false" />
+			<AttributeStr name="_kotem.ISOExtractionTechnique" value="Axis" />
+			<AttributeD1 name="_kotem.MeasurementAngleThreshold" value="0.17453292519943295" />
+			<AttributeD1 name="_kotem.MeasurementDistanceThreshold" value="0.25" />
+			<AttributeD1 name="_kotem.CADAngleThreshold" value="0.00017453292519943296" />
+			<AttributeD1 name="_kotem.CADDistanceThreshold" value="1E-05" />
+		</Attributes>
+	</PreInspectionTraceability>
+	<FileUnits>
+		<PrimaryUnits>
+			<PMIAreaUnit>
+				<UnitName>square mm</UnitName>
+				<UnitConversion>
+					<Factor>0.000001</Factor>
+				</UnitConversion>
+			</PMIAreaUnit>
+			<AngularUnit>
+				<UnitName>radian</UnitName>
+				<UnitConversion>
+					<Factor>1</Factor>
+				</UnitConversion>
+			</AngularUnit>
+			<PMIAngularUnit>
+				<UnitName>degree</UnitName>
+				<UnitConversion>
+					<Factor>0.0174532925199433</Factor>
+				</UnitConversion>
+			</PMIAngularUnit>
+			<LinearUnit>
+				<UnitName>mm</UnitName>
+				<UnitConversion>
+					<Factor>0.001</Factor>
+				</UnitConversion>
+			</LinearUnit>
+			<TemperatureUnit>
+				<UnitName>celsius</UnitName>
+				<UnitConversion>
+					<Factor>1.0</Factor>
+					<Offset>273.15</Offset>
+				</UnitConversion>
+			</TemperatureUnit>
+		</PrimaryUnits>
+		<OtherUnits n="6">
+			<AreaUnit>
+				<UnitName>square m</UnitName>
+				<UnitConversion>
+					<Factor>1</Factor>
+				</UnitConversion>
+			</AreaUnit>
+			<AreaUnit>
+				<UnitName>square um</UnitName>
+				<UnitConversion>
+					<Factor>0.000000000001</Factor>
+				</UnitConversion>
+			</AreaUnit>
+			<AreaUnit>
+				<UnitName>square inch</UnitName>
+				<UnitConversion>
+					<Factor>0.00064516</Factor>
+				</UnitConversion>
+			</AreaUnit>
+			<LinearUnit>
+				<UnitName>m</UnitName>
+				<UnitConversion>
+					<Factor>1</Factor>
+				</UnitConversion>
+			</LinearUnit>
+			<LinearUnit>
+				<UnitName>um</UnitName>
+				<UnitConversion>
+					<Factor>0.000001</Factor>
+				</UnitConversion>
+			</LinearUnit>
+			<LinearUnit>
+				<UnitName>inch</UnitName>
+				<UnitConversion>
+					<Factor>0.0254</Factor>
+				</UnitConversion>
+			</LinearUnit>
+		</OtherUnits>
+	</FileUnits>
+	<DatumDefinitions n="2">
+		<DatumDefinition id="3">
+			<DatumLabel>B</DatumLabel>
+			<FeatureNominalIds n="1">
+				<Id>37</Id>
+			</FeatureNominalIds>
+		</DatumDefinition>
+		<DatumDefinition id="4">
+			<DatumLabel>A</DatumLabel>
+			<FeatureNominalIds n="1">
+				<Id>19</Id>
+			</FeatureNominalIds>
+		</DatumDefinition>
+	</DatumDefinitions>
+	<CoordinateSystems>
+		<CoordinateSystemDefinitions n="1">
+			<CoordinateSystem id="5">
+				<Attributes n="2">
+					<AttributeStr name="_kotem.CSysType" value="global" />
+					<AttributeStr name="_kotem.NominalDOF" value="" />
+				</Attributes>
+				<NominalTransform />
+			</CoordinateSystem>
+		</CoordinateSystemDefinitions>
+		<CommonCoordinateSystemId>5</CommonCoordinateSystemId>
+	</CoordinateSystems>
+	<DatumReferenceFrames n="7">
+		<DatumReferenceFrame id="6">
+			<Attributes n="1">
+				<AttributeStr name="_kotem.NominalDOF" value="xyzuvw" />
+			</Attributes>
+		</DatumReferenceFrame>
+		<DatumReferenceFrame id="7">
+			<Attributes n="2">
+				<AttributeStr name="_kotem.NominalMx" value="1 0 0 0 -1 0 0 0 -1 0 0 -25" />
+				<AttributeStr name="_kotem.NominalDOF" value="z" />
+			</Attributes>
+			<Datums n="2">
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>4</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>PRIMARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>3</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>SECONDARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+			</Datums>
+		</DatumReferenceFrame>
+		<DatumReferenceFrame id="8">
+			<Attributes n="2">
+				<AttributeStr name="_kotem.NominalMx" value="1 0 0 0 -1 0 0 0 -1 0 0 -25" />
+				<AttributeStr name="_kotem.NominalDOF" value="xzv" />
+			</Attributes>
+			<Datums n="1">
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>4</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>PRIMARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+			</Datums>
+		</DatumReferenceFrame>
+		<DatumReferenceFrame id="9">
+			<Attributes n="2">
+				<AttributeStr name="_kotem.NominalMx" value="1 0 0 0 -1 0 0 0 -1 0 0 -25" />
+				<AttributeStr name="_kotem.NominalDOF" value="z" />
+			</Attributes>
+			<Datums n="2">
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>4</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>PRIMARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>3</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>SECONDARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+			</Datums>
+		</DatumReferenceFrame>
+		<DatumReferenceFrame id="10">
+			<Attributes n="2">
+				<AttributeStr name="_kotem.NominalMx" value="1 0 0 0 -1 0 0 0 -1 0 0 -25" />
+				<AttributeStr name="_kotem.NominalDOF" value="z" />
+			</Attributes>
+			<Datums n="2">
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>4</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>PRIMARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>3</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>SECONDARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+			</Datums>
+		</DatumReferenceFrame>
+		<DatumReferenceFrame id="11">
+			<Attributes n="2">
+				<AttributeStr name="_kotem.NominalMx" value="1 0 0 0 -1 0 0 0 -1 0 0 -25" />
+				<AttributeStr name="_kotem.NominalDOF" value="xzv" />
+			</Attributes>
+			<Datums n="1">
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>4</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>PRIMARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+			</Datums>
+		</DatumReferenceFrame>
+		<DatumReferenceFrame id="12">
+			<Attributes n="2">
+				<AttributeStr name="_kotem.NominalMx" value="1 0 0 0 -1 0 0 0 -1 0 0 -25" />
+				<AttributeStr name="_kotem.NominalDOF" value="xzv" />
+			</Attributes>
+			<Datums n="1">
+				<Datum>
+					<SimpleDatum>
+						<DatumDefinitionId>4</DatumDefinitionId>
+						<MaterialModifier>NONE</MaterialModifier>
+						<ReferencedComponent>ACTUAL</ReferencedComponent>
+					</SimpleDatum>
+					<Precedence>
+						<PrecedenceEnum>PRIMARY</PrecedenceEnum>
+					</Precedence>
+				</Datum>
+			</Datums>
+		</DatumReferenceFrame>
+	</DatumReferenceFrames>
+	<Product>
+		<GeometrySet>
+			<PointSet n="20">
+				<Point id="99">
+					<XYZ>35.3499999999999 65 0</XYZ>
+				</Point>
+				<Point id="101">
+					<XYZ>35.3499999999999 65 -50</XYZ>
+				</Point>
+				<Point id="105">
+					<XYZ>42.5 65 0</XYZ>
+				</Point>
+				<Point id="109">
+					<XYZ>42.5 65 -50</XYZ>
+				</Point>
+				<Point id="118">
+					<XYZ>-42.5 0 -50</XYZ>
+				</Point>
+				<Point id="120">
+					<XYZ>-42.5 0 0</XYZ>
+				</Point>
+				<Point id="124">
+					<XYZ>-42.5 65 0</XYZ>
+				</Point>
+				<Point id="128">
+					<XYZ>-42.5 65 -50</XYZ>
+				</Point>
+				<Point id="137">
+					<XYZ>-5 28 0</XYZ>
+				</Point>
+				<Point id="139">
+					<XYZ>5 28 0</XYZ>
+				</Point>
+				<Point id="143">
+					<XYZ>-5 34.65 0</XYZ>
+				</Point>
+				<Point id="147">
+					<XYZ>-35.3499999999999 65 0</XYZ>
+				</Point>
+				<Point id="155">
+					<XYZ>42.5 0 0</XYZ>
+				</Point>
+				<Point id="163">
+					<XYZ>5 34.65 0</XYZ>
+				</Point>
+				<Point id="172">
+					<XYZ>42.5 0 -50</XYZ>
+				</Point>
+				<Point id="185">
+					<XYZ>-35.3499999999999 65 -50</XYZ>
+				</Point>
+				<Point id="187">
+					<XYZ>-5 34.65 -50</XYZ>
+				</Point>
+				<Point id="191">
+					<XYZ>-5 28 -50</XYZ>
+				</Point>
+				<Point id="195">
+					<XYZ>5 28 -50</XYZ>
+				</Point>
+				<Point id="199">
+					<XYZ>5 34.65 -50</XYZ>
+				</Point>
+			</PointSet>
+			<Curve13Set n="60">
+				<Segment13 id="98">
+					<Segment13Core domain="0 1">
+						<StartPoint>35.3499999999999 65 0</StartPoint>
+						<EndPoint>35.3499999999999 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="104">
+					<Segment13Core domain="0 1">
+						<StartPoint>35.3499999999999 65 0</StartPoint>
+						<EndPoint>42.5 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="108">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 0</StartPoint>
+						<EndPoint>42.5 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="112">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 -50</StartPoint>
+						<EndPoint>35.3499999999999 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="117">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 0 -50</StartPoint>
+						<EndPoint>-42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="123">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 0</StartPoint>
+						<EndPoint>-42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="127">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 -50</StartPoint>
+						<EndPoint>-42.5 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="131">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 -50</StartPoint>
+						<EndPoint>-42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="136">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 28 0</StartPoint>
+						<EndPoint>5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="142">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 34.65 0</StartPoint>
+						<EndPoint>-5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="146">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 0</StartPoint>
+						<EndPoint>-5 34.65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="150">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 0</StartPoint>
+						<EndPoint>-35.3499999999999 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="152">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 0</StartPoint>
+						<EndPoint>-42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="154">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 0 0</StartPoint>
+						<EndPoint>42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="158">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 0</StartPoint>
+						<EndPoint>42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="160">
+					<Segment13Core domain="0 1">
+						<StartPoint>35.3499999999999 65 0</StartPoint>
+						<EndPoint>42.5 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="162">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 34.65 0</StartPoint>
+						<EndPoint>35.3499999999999 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="166">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 28 0</StartPoint>
+						<EndPoint>5 34.65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="171">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 0 0</StartPoint>
+						<EndPoint>42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="175">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 -50</StartPoint>
+						<EndPoint>42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="177">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 0</StartPoint>
+						<EndPoint>42.5 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="179">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 0</StartPoint>
+						<EndPoint>42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="184">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 -50</StartPoint>
+						<EndPoint>-5 34.65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="190">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 34.65 -50</StartPoint>
+						<EndPoint>-5 28 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="194">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 28 -50</StartPoint>
+						<EndPoint>5 28 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="198">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 28 -50</StartPoint>
+						<EndPoint>5 34.65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="202">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 34.65 -50</StartPoint>
+						<EndPoint>35.3499999999999 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="204">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 -50</StartPoint>
+						<EndPoint>35.3499999999999 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="206">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 65 -50</StartPoint>
+						<EndPoint>42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="208">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 0 -50</StartPoint>
+						<EndPoint>-42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="210">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 -50</StartPoint>
+						<EndPoint>-42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="212">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 -50</StartPoint>
+						<EndPoint>-42.5 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="217">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 -50</StartPoint>
+						<EndPoint>-35.3499999999999 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="219">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 -50</StartPoint>
+						<EndPoint>-42.5 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="221">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 -50</StartPoint>
+						<EndPoint>-42.5 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="223">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 65 0</StartPoint>
+						<EndPoint>-35.3499999999999 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="228">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 0 -50</StartPoint>
+						<EndPoint>-42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="230">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 0 -50</StartPoint>
+						<EndPoint>-42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="232">
+					<Segment13Core domain="0 1">
+						<StartPoint>42.5 0 0</StartPoint>
+						<EndPoint>42.5 0 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="234">
+					<Segment13Core domain="0 1">
+						<StartPoint>-42.5 0 0</StartPoint>
+						<EndPoint>42.5 0 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="239">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 34.65 -50</StartPoint>
+						<EndPoint>35.3499999999999 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="241">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 34.65 -50</StartPoint>
+						<EndPoint>5 34.65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="243">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 34.65 0</StartPoint>
+						<EndPoint>35.3499999999999 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="245">
+					<Segment13Core domain="0 1">
+						<StartPoint>35.3499999999999 65 0</StartPoint>
+						<EndPoint>35.3499999999999 65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="250">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 0</StartPoint>
+						<EndPoint>-5 34.65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="252">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 34.65 0</StartPoint>
+						<EndPoint>-5 34.65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="254">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 -50</StartPoint>
+						<EndPoint>-5 34.65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="256">
+					<Segment13Core domain="0 1">
+						<StartPoint>-35.3499999999999 65 -50</StartPoint>
+						<EndPoint>-35.3499999999999 65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="261">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 28 -50</StartPoint>
+						<EndPoint>5 34.65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="263">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 28 -50</StartPoint>
+						<EndPoint>5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="265">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 28 0</StartPoint>
+						<EndPoint>5 34.65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="267">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 34.65 -50</StartPoint>
+						<EndPoint>5 34.65 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="272">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 34.65 0</StartPoint>
+						<EndPoint>-5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="274">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 28 -50</StartPoint>
+						<EndPoint>-5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="276">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 34.65 -50</StartPoint>
+						<EndPoint>-5 28 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="278">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 34.65 0</StartPoint>
+						<EndPoint>-5 34.65 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="283">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 28 0</StartPoint>
+						<EndPoint>5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="285">
+					<Segment13Core domain="0 1">
+						<StartPoint>5 28 -50</StartPoint>
+						<EndPoint>5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="287">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 28 -50</StartPoint>
+						<EndPoint>5 28 -50</EndPoint>
+					</Segment13Core>
+				</Segment13>
+				<Segment13 id="289">
+					<Segment13Core domain="0 1">
+						<StartPoint>-5 28 -50</StartPoint>
+						<EndPoint>-5 28 0</EndPoint>
+					</Segment13Core>
+				</Segment13>
+			</Curve13Set>
+			<SurfaceSet n="12">
+				<Plane23 id="95">
+					<Plane23Core domainU="-50 0" domainV="35.3499999999999 42.5">
+						<Origin>0 65 0</Origin>
+						<DirU>0 -0 1</DirU>
+						<DirV>1 0 -0</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="114">
+					<Plane23Core domainU="-50 0" domainV="-65 0">
+						<Origin>-42.5 65 -50</Origin>
+						<DirU>-1.38777878078145e-16 0 -1</DirU>
+						<DirV>0 1 0</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="133">
+					<Plane23Core domainU="-85 0" domainV="-65 0">
+						<Origin>-42.5 65 0</Origin>
+						<DirU>-1 0 0</DirU>
+						<DirV>0 1 0</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="168">
+					<Plane23Core domainU="0 50" domainV="-65 0">
+						<Origin>42.5 65 -50</Origin>
+						<DirU>-1.38777878078145e-16 0 1</DirU>
+						<DirV>0 1 0</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="181">
+					<Plane23Core domainU="-7.105427357601e-15 85" domainV="-65 0">
+						<Origin>-42.5 65 -50</Origin>
+						<DirU>1 0 -0</DirU>
+						<DirV>-0 1 0</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="214">
+					<Plane23Core domainU="-50 0" domainV="-42.5 -35.3499999999999">
+						<Origin>0 65 0</Origin>
+						<DirU>0 -0 1</DirU>
+						<DirV>1 0 -0</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="225">
+					<Plane23Core domainU="-50 0" domainV="-42.5 42.5">
+						<Origin>0 0 0</Origin>
+						<DirU>0 -0 1</DirU>
+						<DirV>1 0 -0</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="236">
+					<Plane23Core domainU="7.07106781186549 49.9924494298888" domainV="0 50">
+						<Origin>0 29.65 -50</Origin>
+						<DirU>0.707106781186546 0.707106781186549 0</DirU>
+						<DirV>-0 0 1</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="247">
+					<Plane23Core domainU="17.2824218993777 60.203803517401" domainV="0 50">
+						<Origin>-47.5705177203767 77.2205177203769 -50</Origin>
+						<DirU>0.707106781186546 -0.707106781186549 0</DirU>
+						<DirV>0 0 1</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="258">
+					<Plane23Core domainU="-30.3812392190608 -23.7312392190608" domainV="0 50">
+						<Origin>5 58.3812392190608 -50</Origin>
+						<DirU>1.14197018987195e-16 1 0</DirU>
+						<DirV>-0 0 1</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="269">
+					<Plane23Core domainU="23.7312392190608 30.3812392190608" domainV="0 50">
+						<Origin>-5 58.3812392190608 -50</Origin>
+						<DirU>1.14197018987195e-16 -1 0</DirU>
+						<DirV>0 0 1</DirV>
+					</Plane23Core>
+				</Plane23>
+				<Plane23 id="280">
+					<Plane23Core domainU="-50 0" domainV="0 9.99999999999999">
+						<Origin>-5 28 -50</Origin>
+						<DirU>0 0 -1</DirU>
+						<DirV>1 0 0</DirV>
+					</Plane23Core>
+				</Plane23>
+			</SurfaceSet>
+		</GeometrySet>
+		<TopologySet>
+			<VertexSet n="20">
+				<Vertex id="100">
+					<Point>
+						<Id>99</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="102">
+					<Point>
+						<Id>101</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="106">
+					<Point>
+						<Id>105</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="110">
+					<Point>
+						<Id>109</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="119">
+					<Point>
+						<Id>118</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="121">
+					<Point>
+						<Id>120</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="125">
+					<Point>
+						<Id>124</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="129">
+					<Point>
+						<Id>128</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="138">
+					<Point>
+						<Id>137</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="140">
+					<Point>
+						<Id>139</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="144">
+					<Point>
+						<Id>143</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="148">
+					<Point>
+						<Id>147</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="156">
+					<Point>
+						<Id>155</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="164">
+					<Point>
+						<Id>163</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="173">
+					<Point>
+						<Id>172</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="186">
+					<Point>
+						<Id>185</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="188">
+					<Point>
+						<Id>187</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="192">
+					<Point>
+						<Id>191</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="196">
+					<Point>
+						<Id>195</Id>
+					</Point>
+				</Vertex>
+				<Vertex id="200">
+					<Point>
+						<Id>199</Id>
+					</Point>
+				</Vertex>
+			</VertexSet>
+			<EdgeSet n="60">
+				<Edge id="103" label="#114: 'NONE' | #103: 'NONE' | #162: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>98</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>100</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>102</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="107" label="#358: 'NONE' | #209: 'NONE' | #378: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>104</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>100</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>106</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="111" label="#295: 'NONE' | #18: 'NONE' | #270: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>108</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>106</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>110</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="113" label="#116: 'NONE' | #339: 'NONE' | #392: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>112</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>110</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>102</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="122" label="#314: 'NONE' | #42: 'NONE' | #133: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>117</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>119</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>121</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="126" label="#395: 'NONE' | #200: 'NONE' | #172: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>123</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>125</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>121</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="130" label="#354: 'NONE' | #26: 'NONE' | #341: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>127</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>129</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>125</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="132" label="#190: 'NONE' | #371: 'NONE' | #386: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>131</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>129</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>119</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="141" label="#157: 'NONE' | #246: 'NONE' | #33: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>136</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>138</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>140</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="145" label="#16: 'NONE' | #323: 'NONE' | #87: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>142</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>144</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>138</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="149" label="#180: 'NONE' | #134: 'NONE' | #346: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>146</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>148</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>144</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="151" label="#425: 'NONE' | #195: 'NONE' | #11: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>150</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>125</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>148</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="153" label="#420: 'NONE' | #200: 'NONE' | #172: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>152</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>125</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>121</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="157" label="#360: 'NONE' | #281: 'NONE' | #113: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>154</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>121</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>156</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="159" label="#24: 'NONE' | #164: 'NONE' | #145: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>158</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>106</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>156</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="161" label="#92: 'NONE' | #209: 'NONE' | #378: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>160</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>100</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>106</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="165" label="#44: 'NONE' | #261: 'NONE' | #8: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>162</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>164</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>100</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="167" label="#153: 'NONE' | #80: 'NONE' | #205: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>166</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>140</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>164</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="174" label="#250: 'NONE' | #317: 'NONE' | #222: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>171</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>156</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>173</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="176" label="#109: 'NONE' | #252: 'NONE' | #147: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>175</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>110</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>173</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="178" label="#122: 'NONE' | #18: 'NONE' | #270: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>177</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>106</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>110</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="180" label="#88: 'NONE' | #164: 'NONE' | #145: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>179</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>106</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>156</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="189" label="#175: 'NONE' | #242: 'NONE' | #212: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>184</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>186</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>188</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="193" label="#428: 'NONE' | #396: 'NONE' | #123: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>190</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>188</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>192</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="197" label="#282: 'NONE' | #417: 'NONE' | #288: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>194</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>192</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>196</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="201" label="#64: 'NONE' | #112: 'NONE' | #308: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>198</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>196</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>200</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="203" label="#402: 'NONE' | #355: 'NONE' | #50: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>202</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>200</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>102</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="205" label="#286: 'NONE' | #339: 'NONE' | #392: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>204</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>110</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>102</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="207" label="#291: 'NONE' | #252: 'NONE' | #147: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>206</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>110</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>173</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="209" label="#27: 'NONE' | #333: 'NONE' | #89: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>208</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>173</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>119</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="211" label="#194: 'NONE' | #371: 'NONE' | #386: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>210</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>129</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>119</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="213" label="#332: 'NONE' | #275: 'NONE' | #174: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>212</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>186</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>129</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="218" label="#225: 'NONE' | #158: 'NONE' | #177: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>217</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>186</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>148</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="220" label="#31: 'NONE' | #275: 'NONE' | #174: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>219</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>186</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>129</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="222" label="#263: 'NONE' | #26: 'NONE' | #341: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>221</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>129</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>125</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="224" label="#81: 'NONE' | #195: 'NONE' | #11: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>223</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>125</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>148</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="229" label="#59: 'NONE' | #42: 'NONE' | #133: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>228</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>119</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>121</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="231" label="#20: 'NONE' | #333: 'NONE' | #89: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>230</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>173</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>119</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="233" label="#29: 'NONE' | #317: 'NONE' | #222: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>232</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>156</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>173</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="235" label="#125: 'NONE' | #281: 'NONE' | #113: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>234</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>121</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>156</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="240" label="#299: 'NONE' | #355: 'NONE' | #50: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>239</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>200</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>102</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="242" label="#325: 'NONE' | #37: 'NONE' | #104: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>241</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>200</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>164</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="244" label="#393: 'NONE' | #261: 'NONE' | #8: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>243</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>164</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>100</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="246" label="#197: 'NONE' | #103: 'NONE' | #162: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>245</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>100</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>102</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="251" label="#345: 'NONE' | #134: 'NONE' | #346: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>250</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>148</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>144</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="253" label="#167: 'NONE' | #126: 'NONE' | #9: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>252</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>144</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>188</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="255" label="#151: 'NONE' | #242: 'NONE' | #212: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>254</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>186</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>188</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="257" label="#182: 'NONE' | #158: 'NONE' | #177: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>256</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>186</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>148</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="262" label="#184: 'NONE' | #112: 'NONE' | #308: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>261</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>196</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>200</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="264" label="#387: 'NONE' | #86: 'NONE' | #71: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>263</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>196</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>140</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="266" label="#22: 'NONE' | #80: 'NONE' | #205: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>265</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>140</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>164</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="268" label="#118: 'NONE' | #37: 'NONE' | #104: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>267</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>200</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>164</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="273" label="#53: 'NONE' | #323: 'NONE' | #87: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>272</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>144</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>138</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="275" label="#363: 'NONE' | #12: 'NONE' | #131: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>274</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>192</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>138</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="277" label="#256: 'NONE' | #396: 'NONE' | #123: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>276</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>188</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>192</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="279" label="#84: 'NONE' | #126: 'NONE' | #9: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>278</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>144</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>188</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="284" label="#211: 'NONE' | #246: 'NONE' | #33: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>283</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>138</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>140</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="286" label="#56: 'NONE' | #86: 'NONE' | #71: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>285</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>196</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>140</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="288" label="#218: 'NONE' | #417: 'NONE' | #288: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>287</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>192</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>196</Id>
+					</VertexEnd>
+				</Edge>
+				<Edge id="290" label="#223: 'NONE' | #12: 'NONE' | #131: 'NONE'" color="0 0 0">
+					<Curve>
+						<Id>289</Id>
+					</Curve>
+					<VertexBeg>
+						<Id>192</Id>
+					</VertexBeg>
+					<VertexEnd>
+						<Id>138</Id>
+					</VertexEnd>
+				</Edge>
+			</EdgeSet>
+			<LoopSet n="12">
+				<Loop id="97" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>103</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>107</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>111</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>113</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="116" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented>
+								<Id>122</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>126</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>130</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>132</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="135" form="OUTER">
+					<CoEdges n="10">
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>141</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>145</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>149</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>151</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>153</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>157</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>159</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>161</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>165</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>167</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="170" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented>
+								<Id>174</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>176</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>178</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>180</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="183" form="OUTER">
+					<CoEdges n="10">
+						<CoEdge>
+							<EdgeOriented>
+								<Id>189</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>193</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>197</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>201</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>203</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>205</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>207</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>209</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>211</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>213</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="216" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>218</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>220</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>222</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>224</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="227" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>229</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>231</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>233</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>235</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="238" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>240</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>242</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>244</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>246</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="249" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented>
+								<Id>251</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>253</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>255</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>257</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="260" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>262</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>264</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>266</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>268</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="271" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented>
+								<Id>273</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>275</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>277</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>279</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+				<Loop id="282" form="OUTER">
+					<CoEdges n="4">
+						<CoEdge>
+							<EdgeOriented>
+								<Id>284</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>286</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented turned="1">
+								<Id>288</Id>
+							</EdgeOriented>
+						</CoEdge>
+						<CoEdge>
+							<EdgeOriented>
+								<Id>290</Id>
+							</EdgeOriented>
+						</CoEdge>
+					</CoEdges>
+				</Loop>
+			</LoopSet>
+			<FaceSet n="12">
+				<Face id="96" label="#364: 'NONE' | #290: 'NONE'" color="128 128 128">
+					<Surface>
+						<Id>95</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>97</Id>
+					</LoopIds>
+				</Face>
+				<Face id="115" label="#54: 'NONE' | #374: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>114</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>116</Id>
+					</LoopIds>
+				</Face>
+				<Face id="134" label="#287: 'NONE' | #249: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>133</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>135</Id>
+					</LoopIds>
+				</Face>
+				<Face id="169" label="#292: 'NONE' | #108: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>168</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>170</Id>
+					</LoopIds>
+				</Face>
+				<Face id="182" label="#412: 'NONE' | #23: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>181</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>183</Id>
+					</LoopIds>
+				</Face>
+				<Face id="215" label="#119: 'NONE' | #208: 'NONE'" color="128 128 128">
+					<Surface>
+						<Id>214</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>216</Id>
+					</LoopIds>
+				</Face>
+				<Face id="226" label="#403: 'NONE' | #326: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>225</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>227</Id>
+					</LoopIds>
+				</Face>
+				<Face id="237" label="#213: 'NONE' | #43: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>236</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>238</Id>
+					</LoopIds>
+				</Face>
+				<Face id="248" label="#95: 'NONE' | #277: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>247</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>249</Id>
+					</LoopIds>
+				</Face>
+				<Face id="259" label="#178: 'NONE' | #77: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>258</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>260</Id>
+					</LoopIds>
+				</Face>
+				<Face id="270" label="#7: 'NONE' | #408: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>269</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>271</Id>
+					</LoopIds>
+				</Face>
+				<Face id="281" label="#49: 'NONE' | #139: 'NONE'" color="128 128 128" turned="1">
+					<Surface>
+						<Id>280</Id>
+					</Surface>
+					<LoopIds n="1">
+						<Id>282</Id>
+					</LoopIds>
+				</Face>
+			</FaceSet>
+			<BodySet n="1">
+				<Body id="291">
+					<FaceIds n="12">
+						<Id>96</Id>
+						<Id>115</Id>
+						<Id>134</Id>
+						<Id>169</Id>
+						<Id>182</Id>
+						<Id>215</Id>
+						<Id>226</Id>
+						<Id>237</Id>
+						<Id>248</Id>
+						<Id>259</Id>
+						<Id>270</Id>
+						<Id>281</Id>
+					</FaceIds>
+					<LoopIds n="12">
+						<Id>97</Id>
+						<Id>116</Id>
+						<Id>135</Id>
+						<Id>170</Id>
+						<Id>183</Id>
+						<Id>216</Id>
+						<Id>227</Id>
+						<Id>238</Id>
+						<Id>249</Id>
+						<Id>260</Id>
+						<Id>271</Id>
+						<Id>282</Id>
+					</LoopIds>
+					<EdgeIds n="60">
+						<Id>103</Id>
+						<Id>107</Id>
+						<Id>111</Id>
+						<Id>113</Id>
+						<Id>122</Id>
+						<Id>126</Id>
+						<Id>130</Id>
+						<Id>132</Id>
+						<Id>141</Id>
+						<Id>145</Id>
+						<Id>149</Id>
+						<Id>151</Id>
+						<Id>153</Id>
+						<Id>157</Id>
+						<Id>159</Id>
+						<Id>161</Id>
+						<Id>165</Id>
+						<Id>167</Id>
+						<Id>174</Id>
+						<Id>176</Id>
+						<Id>178</Id>
+						<Id>180</Id>
+						<Id>189</Id>
+						<Id>193</Id>
+						<Id>197</Id>
+						<Id>201</Id>
+						<Id>203</Id>
+						<Id>205</Id>
+						<Id>207</Id>
+						<Id>209</Id>
+						<Id>211</Id>
+						<Id>213</Id>
+						<Id>218</Id>
+						<Id>220</Id>
+						<Id>222</Id>
+						<Id>224</Id>
+						<Id>229</Id>
+						<Id>231</Id>
+						<Id>233</Id>
+						<Id>235</Id>
+						<Id>240</Id>
+						<Id>242</Id>
+						<Id>244</Id>
+						<Id>246</Id>
+						<Id>251</Id>
+						<Id>253</Id>
+						<Id>255</Id>
+						<Id>257</Id>
+						<Id>262</Id>
+						<Id>264</Id>
+						<Id>266</Id>
+						<Id>268</Id>
+						<Id>273</Id>
+						<Id>275</Id>
+						<Id>277</Id>
+						<Id>279</Id>
+						<Id>284</Id>
+						<Id>286</Id>
+						<Id>288</Id>
+						<Id>290</Id>
+					</EdgeIds>
+					<VertexIds n="20">
+						<Id>100</Id>
+						<Id>102</Id>
+						<Id>106</Id>
+						<Id>110</Id>
+						<Id>119</Id>
+						<Id>121</Id>
+						<Id>125</Id>
+						<Id>129</Id>
+						<Id>138</Id>
+						<Id>140</Id>
+						<Id>144</Id>
+						<Id>148</Id>
+						<Id>156</Id>
+						<Id>164</Id>
+						<Id>173</Id>
+						<Id>186</Id>
+						<Id>188</Id>
+						<Id>192</Id>
+						<Id>196</Id>
+						<Id>200</Id>
+					</VertexIds>
+				</Body>
+			</BodySet>
+		</TopologySet>
+		<PartSet n="1">
+			<Part id="94">
+				<FeatureNominalIds n="15">
+					<Id>19</Id>
+					<Id>22</Id>
+					<Id>25</Id>
+					<Id>28</Id>
+					<Id>31</Id>
+					<Id>34</Id>
+					<Id>37</Id>
+					<Id>40</Id>
+					<Id>43</Id>
+					<Id>46</Id>
+					<Id>49</Id>
+					<Id>52</Id>
+					<Id>55</Id>
+					<Id>58</Id>
+					<Id>61</Id>
+				</FeatureNominalIds>
+				<CharacteristicNominalIds n="10">
+					<Id>65</Id>
+					<Id>68</Id>
+					<Id>71</Id>
+					<Id>74</Id>
+					<Id>77</Id>
+					<Id>80</Id>
+					<Id>83</Id>
+					<Id>86</Id>
+					<Id>89</Id>
+					<Id>92</Id>
+				</CharacteristicNominalIds>
+				<DatumDefinitionIds n="2">
+					<Id>3</Id>
+					<Id>4</Id>
+				</DatumDefinitionIds>
+				<DatumReferenceFrameIds n="7">
+					<Id>6</Id>
+					<Id>7</Id>
+					<Id>8</Id>
+					<Id>9</Id>
+					<Id>10</Id>
+					<Id>11</Id>
+					<Id>12</Id>
+				</DatumReferenceFrameIds>
+				<BodyIds n="1">
+					<Id>291</Id>
+				</BodyIds>
+			</Part>
+		</PartSet>
+		<RootPart>
+			<Id>94</Id>
+		</RootPart>
+	</Product>
+	<Features>
+		<FeatureDefinitions n="15">
+			<PlaneFeatureDefinition id="18" />
+			<PlaneFeatureDefinition id="21" />
+			<PlaneFeatureDefinition id="24" />
+			<OppositeParallelPlanesFeatureDefinition id="27">
+				<InternalExternal>EXTERNAL</InternalExternal>
+				<Width>50</Width>
+				<Length>85</Length>
+				<EndType>
+					<SlotEndEnum>UNDEFINED</SlotEndEnum>
+				</EndType>
+				<Depth>65</Depth>
+			</OppositeParallelPlanesFeatureDefinition>
+			<PlaneFeatureDefinition id="30" />
+			<PlaneFeatureDefinition id="33" />
+			<OppositeParallelPlanesFeatureDefinition id="36">
+				<InternalExternal>EXTERNAL</InternalExternal>
+				<Width>85</Width>
+				<Length>50</Length>
+				<EndType>
+					<SlotEndEnum>UNDEFINED</SlotEndEnum>
+				</EndType>
+				<Depth>65</Depth>
+			</OppositeParallelPlanesFeatureDefinition>
+			<PlaneFeatureDefinition id="39" />
+			<PlaneFeatureDefinition id="42" />
+			<GroupFeatureDefinition id="45" />
+			<PlaneFeatureDefinition id="48" />
+			<PlaneFeatureDefinition id="51" />
+			<PlaneFeatureDefinition id="54" />
+			<OppositeParallelPlanesFeatureDefinition id="57">
+				<InternalExternal>INTERNAL</InternalExternal>
+				<Width>10</Width>
+				<Length>6.65000000000001</Length>
+				<EndType>
+					<SlotEndEnum>UNDEFINED</SlotEndEnum>
+				</EndType>
+				<Depth>50</Depth>
+			</OppositeParallelPlanesFeatureDefinition>
+			<PlaneFeatureDefinition id="60" />
+		</FeatureDefinitions>
+		<FeatureNominals n="15">
+			<PlaneFeatureNominal id="19">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>データム形体A</Name>
+				<FeatureDefinitionId>18</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>226</Id>
+				</EntityInternalIds>
+				<Location>0 0 -25</Location>
+				<Normal>-0 -1 -0</Normal>
+				<PolyLine count="5">42.5 0 -50
+42.5 0 0
+-42.5 0 0
+-42.5 0 -50
+42.5 0 -50</PolyLine>
+			</PlaneFeatureNominal>
+			<PlaneFeatureNominal id="22">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>正面</Name>
+				<FeatureDefinitionId>21</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>134</Id>
+				</EntityInternalIds>
+				<Location>0 32.5 0</Location>
+				<Normal>-0 -0 1</Normal>
+				<PolyLine count="5">42.5 65 0
+-42.5 65 0
+-42.5 0 0
+42.5 0 0
+42.5 65 0</PolyLine>
+			</PlaneFeatureNominal>
+			<PlaneFeatureNominal id="25">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>背面</Name>
+				<FeatureDefinitionId>24</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>182</Id>
+				</EntityInternalIds>
+				<Location>-0.000000000000003552713678 32.5 -50</Location>
+				<Normal>-0 -0 -1</Normal>
+				<PolyLine count="5">-42.5 65 -50
+42.5 65 -50
+42.5 0 -50
+-42.5 0 -50
+-42.5 65 -50</PolyLine>
+			</PlaneFeatureNominal>
+			<OppositeParallelPlanesFeatureNominal id="28">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="LeastSquaresHighPoint" />
+				</Attributes>
+				<Name>Vブロック奥行</Name>
+				<FeatureDefinitionId>27</FeatureDefinitionId>
+				<EntityInternalIds n="2">
+					<Id>134</Id>
+					<Id>182</Id>
+				</EntityInternalIds>
+				<CenterPlane>
+					<Point>0 32.5 -25</Point>
+					<Normal>0 0 1</Normal>
+				</CenterPlane>
+				<LengthVector>-1 0 0</LengthVector>
+				<DepthVector>0 -1 0</DepthVector>
+			</OppositeParallelPlanesFeatureNominal>
+			<PlaneFeatureNominal id="31">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>左側面</Name>
+				<FeatureDefinitionId>30</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>115</Id>
+				</EntityInternalIds>
+				<Location>-42.5 32.5 -25</Location>
+				<Normal>-1 -0 1.3877787807814457E-16</Normal>
+				<PolyLine count="5">-42.5 65 0
+-42.5 65 -50
+-42.5 0 -50
+-42.5 0 0
+-42.5 65 0</PolyLine>
+			</PlaneFeatureNominal>
+			<PlaneFeatureNominal id="34">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>右側面</Name>
+				<FeatureDefinitionId>33</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>169</Id>
+				</EntityInternalIds>
+				<Location>42.5 32.5 -25</Location>
+				<Normal>1 -0 1.3877787807814457E-16</Normal>
+				<PolyLine count="5">42.5 65 -50
+42.5 65 0
+42.5 0 0
+42.5 0 -50
+42.5 65 -50</PolyLine>
+			</PlaneFeatureNominal>
+			<OppositeParallelPlanesFeatureNominal id="37">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="LeastSquaresHighPoint" />
+				</Attributes>
+				<Name>Vブロック幅</Name>
+				<FeatureDefinitionId>36</FeatureDefinitionId>
+				<EntityInternalIds n="2">
+					<Id>115</Id>
+					<Id>169</Id>
+				</EntityInternalIds>
+				<CenterPlane>
+					<Point>0 32.5 -25</Point>
+					<Normal>1 -0 -0</Normal>
+				</CenterPlane>
+				<LengthVector>1.3877787807814457E-16 -0 1</LengthVector>
+				<DepthVector>-0 -1 0</DepthVector>
+			</OppositeParallelPlanesFeatureNominal>
+			<PlaneFeatureNominal id="40">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>V溝右</Name>
+				<FeatureDefinitionId>39</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>237</Id>
+				</EntityInternalIds>
+				<Location>20.1749999999999 49.825 -25</Location>
+				<Normal>-0.7071067811865489 0.7071067811865462 -0</Normal>
+				<PolyLine count="5">4.99999999999999 34.65 0.000000000000021316282072
+35.3499999999999 65 0.000000000000021316282072
+35.3499999999999 65 -50
+4.99999999999999 34.65 -50
+4.99999999999999 34.65 0.000000000000021316282072</PolyLine>
+			</PlaneFeatureNominal>
+			<PlaneFeatureNominal id="43">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>V溝左</Name>
+				<FeatureDefinitionId>42</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>248</Id>
+				</EntityInternalIds>
+				<Location>-20.1749999999999 49.825 -25</Location>
+				<Normal>0.7071067811865489 0.7071067811865462 -0</Normal>
+				<PolyLine count="5">-35.3499999999999 65 0.000000000000021316282072
+-4.99999999999999 34.65 0.000000000000021316282072
+-4.99999999999999 34.65 -50
+-35.3499999999999 65 -50
+-35.3499999999999 65 0.000000000000021316282072</PolyLine>
+			</PlaneFeatureNominal>
+			<GroupFeatureNominal id="46">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="Unspecified" />
+				</Attributes>
+				<Name>V溝</Name>
+				<FeatureDefinitionId>45</FeatureDefinitionId>
+				<FeatureNominalIds n="2">
+					<Id>40</Id>
+					<Id>43</Id>
+				</FeatureNominalIds>
+			</GroupFeatureNominal>
+			<PlaneFeatureNominal id="49">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>ブロック高さ</Name>
+				<FeatureDefinitionId>48</FeatureDefinitionId>
+				<EntityInternalIds n="2">
+					<Id>96</Id>
+					<Id>215</Id>
+				</EntityInternalIds>
+				<Location>0 65 -25</Location>
+				<Normal>0 1 0</Normal>
+				<PolyLine count="5">-42.5 65 -50
+-42.5 65 0
+42.5 65 0
+42.5 65 -50
+-42.5 65 -50</PolyLine>
+			</PlaneFeatureNominal>
+			<PlaneFeatureNominal id="52">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>ニゲ形状1</Name>
+				<FeatureDefinitionId>51</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>259</Id>
+				</EntityInternalIds>
+				<Location>5 31.325 -25</Location>
+				<Normal>-1 1.1419701898719534E-16 -0</Normal>
+				<PolyLine count="5">5 28 0
+5 34.65 0
+5 34.65 -50
+5 28 -50
+5 28 0</PolyLine>
+			</PlaneFeatureNominal>
+			<PlaneFeatureNominal id="55">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>ニゲ形状2</Name>
+				<FeatureDefinitionId>54</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>270</Id>
+				</EntityInternalIds>
+				<Location>-5 31.325 -25</Location>
+				<Normal>1 1.1419701898719534E-16 -0</Normal>
+				<PolyLine count="5">-5 34.65 0
+-5 28 0
+-5 28 -50
+-5 34.65 -50
+-5 34.65 0</PolyLine>
+			</PlaneFeatureNominal>
+			<OppositeParallelPlanesFeatureNominal id="58">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="LeastSquaresHighPoint" />
+				</Attributes>
+				<Name>ニゲ形状</Name>
+				<FeatureDefinitionId>57</FeatureDefinitionId>
+				<EntityInternalIds n="2">
+					<Id>259</Id>
+					<Id>270</Id>
+				</EntityInternalIds>
+				<CenterPlane>
+					<Point>0 31.325 -25</Point>
+					<Normal>1 -0 -0</Normal>
+				</CenterPlane>
+				<LengthVector>-1.1419701898719534E-16 -1 -0</LengthVector>
+				<DepthVector>0 0 -1</DepthVector>
+			</OppositeParallelPlanesFeatureNominal>
+			<PlaneFeatureNominal id="61">
+				<Attributes n="1">
+					<AttributeStr name="_kotem.SubstituteFeatureAlgorithm" value="MinimumSeparation" />
+				</Attributes>
+				<Name>ニゲ形状深さ</Name>
+				<FeatureDefinitionId>60</FeatureDefinitionId>
+				<EntityInternalIds n="1">
+					<Id>281</Id>
+				</EntityInternalIds>
+				<Location>0 28 -25</Location>
+				<Normal>-0 1 -0</Normal>
+				<PolyLine count="5">5 28 0
+5 28 -50
+-5 28 -50
+-5 28 0
+5 28 0</PolyLine>
+			</PlaneFeatureNominal>
+		</FeatureNominals>
+		<FeatureItems n="15">
+			<PlaneFeatureItem id="20">
+				<FeatureNominalId>19</FeatureNominalId>
+				<FeatureName>データム形体A@MinimumSeparation</FeatureName>
+				<UUID>32a717fe-a24a-475f-a265-ceda874c1293</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<PlaneFeatureItem id="23">
+				<FeatureNominalId>22</FeatureNominalId>
+				<FeatureName>正面@MinimumSeparation</FeatureName>
+				<UUID>3bee7ae6-270a-46a2-b476-f4dd094fde5f</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<PlaneFeatureItem id="26">
+				<FeatureNominalId>25</FeatureNominalId>
+				<FeatureName>背面@MinimumSeparation</FeatureName>
+				<UUID>37c56f12-01a9-489b-8a2a-8eabfd1c713e</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<OppositeParallelPlanesFeatureItem id="29">
+				<FeatureNominalId>28</FeatureNominalId>
+				<FeatureName>Vブロック奥行@LeastSquaresHighPoint</FeatureName>
+				<UUID>31bb2640-45d8-4d1f-a50b-e0d0012897a0</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</OppositeParallelPlanesFeatureItem>
+			<PlaneFeatureItem id="32">
+				<FeatureNominalId>31</FeatureNominalId>
+				<FeatureName>左側面@MinimumSeparation</FeatureName>
+				<UUID>a4881a70-eef7-43df-a45e-4203dc301e5d</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<PlaneFeatureItem id="35">
+				<FeatureNominalId>34</FeatureNominalId>
+				<FeatureName>右側面@MinimumSeparation</FeatureName>
+				<UUID>64575c73-d444-4206-abfa-45898de299dd</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<OppositeParallelPlanesFeatureItem id="38">
+				<FeatureNominalId>37</FeatureNominalId>
+				<FeatureName>Vブロック幅@LeastSquaresHighPoint</FeatureName>
+				<UUID>2759c57d-8a7e-423e-8288-aea392d9fc2e</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</OppositeParallelPlanesFeatureItem>
+			<PlaneFeatureItem id="41">
+				<FeatureNominalId>40</FeatureNominalId>
+				<FeatureName>V溝右@MinimumSeparation</FeatureName>
+				<UUID>85f32c88-b670-4c48-82ce-96e6eecdb866</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<PlaneFeatureItem id="44">
+				<FeatureNominalId>43</FeatureNominalId>
+				<FeatureName>V溝左@MinimumSeparation</FeatureName>
+				<UUID>9482cf28-55c5-4ccd-a381-d708164bfe05</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<GroupFeatureItem id="47">
+				<FeatureNominalId>46</FeatureNominalId>
+				<FeatureName>V溝@Unspecified</FeatureName>
+				<UUID>a2483998-12ff-4bfe-9803-e0ea83ab57b5</UUID>
+				<SubstituteFeatureAlgorithm>
+					<SubstituteFeatureAlgorithmEnum>UNDEFINED</SubstituteFeatureAlgorithmEnum>
+				</SubstituteFeatureAlgorithm>
+			</GroupFeatureItem>
+			<PlaneFeatureItem id="50">
+				<FeatureNominalId>49</FeatureNominalId>
+				<FeatureName>ブロック高さ@MinimumSeparation</FeatureName>
+				<UUID>5d9ea4ac-1532-4d5e-ac05-d7fd5fa80dab</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<PlaneFeatureItem id="53">
+				<FeatureNominalId>52</FeatureNominalId>
+				<FeatureName>ニゲ形状1@MinimumSeparation</FeatureName>
+				<UUID>c01bf142-2145-47c6-af30-7b00659d7e72</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<PlaneFeatureItem id="56">
+				<FeatureNominalId>55</FeatureNominalId>
+				<FeatureName>ニゲ形状2@MinimumSeparation</FeatureName>
+				<UUID>7eaca568-e6ed-4987-9026-b5bede034649</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+			<OppositeParallelPlanesFeatureItem id="59">
+				<FeatureNominalId>58</FeatureNominalId>
+				<FeatureName>ニゲ形状@LeastSquaresHighPoint</FeatureName>
+				<UUID>9389f201-f817-48c1-9e54-daa13f46a24a</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</OppositeParallelPlanesFeatureItem>
+			<PlaneFeatureItem id="62">
+				<FeatureNominalId>61</FeatureNominalId>
+				<FeatureName>ニゲ形状深さ@MinimumSeparation</FeatureName>
+				<UUID>7d8c2291-291e-4daa-9e41-126ac2d5d397</UUID>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<DeterminationMode>
+					<Checked>
+						<CheckDetails>
+							<Measured />
+						</CheckDetails>
+					</Checked>
+				</DeterminationMode>
+			</PlaneFeatureItem>
+		</FeatureItems>
+	</Features>
+	<Characteristics>
+		<FormalStandardId>2</FormalStandardId>
+		<CharacteristicDefinitions n="10">
+			<WidthCharacteristicDefinition id="64">
+				<Tolerance>
+					<MaxValue>0.1</MaxValue>
+					<MinValue>-0.1</MinValue>
+					<DefinedAsLimit>false</DefinedAsLimit>
+				</Tolerance>
+			</WidthCharacteristicDefinition>
+			<WidthCharacteristicDefinition id="67">
+				<Tolerance>
+					<MaxValue>0.2</MaxValue>
+					<MinValue>-0.2</MinValue>
+					<DefinedAsLimit>false</DefinedAsLimit>
+				</Tolerance>
+			</WidthCharacteristicDefinition>
+			<WidthCharacteristicDefinition id="70">
+				<Tolerance>
+					<MaxValue>0.1</MaxValue>
+					<MinValue>-0.1</MinValue>
+					<DefinedAsLimit>false</DefinedAsLimit>
+				</Tolerance>
+			</WidthCharacteristicDefinition>
+			<FlatnessCharacteristicDefinition id="73">
+				<Attributes n="4">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.ZoneShape" value="NonDiametricalZone" />
+					<AttributeI1 name="_kotem.DatumReferenceFrameId" value="6" />
+					<AttributeStr name="_kotem.Interpretation" value="Axis" />
+				</Attributes>
+				<ToleranceValue>0.01</ToleranceValue>
+			</FlatnessCharacteristicDefinition>
+			<PositionCharacteristicDefinition id="76">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeI1 name="_kotem.DesiredCrossSectionCount" value="10" />
+					<AttributeStr name="_kotem.Interpretation" value="Axis" />
+				</Attributes>
+				<ToleranceValue>0.2</ToleranceValue>
+				<DatumReferenceFrameId>7</DatumReferenceFrameId>
+				<MaterialCondition>NONE</MaterialCondition>
+				<ZoneShape>
+					<NonDiametricalZone>
+						<ZoneOrientationVector>1 -0 -0</ZoneOrientationVector>
+					</NonDiametricalZone>
+				</ZoneShape>
+			</PositionCharacteristicDefinition>
+			<SurfaceProfileCharacteristicDefinition id="79">
+				<Attributes n="2">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.ZoneShape" value="NonDiametricalZone" />
+				</Attributes>
+				<ToleranceValue>0.2</ToleranceValue>
+				<DatumReferenceFrameId>8</DatumReferenceFrameId>
+			</SurfaceProfileCharacteristicDefinition>
+			<SurfaceProfileCharacteristicDefinition id="82">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.SimultaneityModifier" value="CommonZone" />
+					<AttributeStr name="_kotem.ZoneShape" value="NonDiametricalZone" />
+				</Attributes>
+				<CommonZone>true</CommonZone>
+				<ToleranceValue>0.01</ToleranceValue>
+				<DatumReferenceFrameId>9</DatumReferenceFrameId>
+			</SurfaceProfileCharacteristicDefinition>
+			<PerpendicularityCharacteristicDefinition id="85">
+				<Attributes n="4">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.ZoneShape" value="NonDiametricalZone" />
+					<AttributeI1 name="_kotem.DesiredCrossSectionCount" value="10" />
+					<AttributeStr name="_kotem.Interpretation" value="Axis" />
+				</Attributes>
+				<ToleranceValue>0.01</ToleranceValue>
+				<DatumReferenceFrameId>11</DatumReferenceFrameId>
+				<MaterialCondition>NONE</MaterialCondition>
+				<ZoneShape>
+					<PlanarZone />
+				</ZoneShape>
+			</PerpendicularityCharacteristicDefinition>
+			<SurfaceProfileCharacteristicDefinition id="88">
+				<Attributes n="2">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.ZoneShape" value="NonDiametricalZone" />
+				</Attributes>
+				<ToleranceValue>0.5</ToleranceValue>
+				<DatumReferenceFrameId>12</DatumReferenceFrameId>
+			</SurfaceProfileCharacteristicDefinition>
+			<PerpendicularityCharacteristicDefinition id="91">
+				<Attributes n="4">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.ZoneShape" value="NonDiametricalZone" />
+					<AttributeI1 name="_kotem.DesiredCrossSectionCount" value="10" />
+					<AttributeStr name="_kotem.Interpretation" value="Axis" />
+				</Attributes>
+				<ToleranceValue>0.01</ToleranceValue>
+				<DatumReferenceFrameId>10</DatumReferenceFrameId>
+				<MaterialCondition>NONE</MaterialCondition>
+				<ZoneShape>
+					<PlanarZone />
+				</ZoneShape>
+			</PerpendicularityCharacteristicDefinition>
+		</CharacteristicDefinitions>
+		<CharacteristicNominals n="10">
+			<WidthCharacteristicNominal id="65">
+				<CharacteristicDefinitionId>64</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>37</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>02</Designator>
+				</CharacteristicDesignator>
+				<TargetValue>85</TargetValue>
+			</WidthCharacteristicNominal>
+			<WidthCharacteristicNominal id="68">
+				<CharacteristicDefinitionId>67</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>58</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>08</Designator>
+				</CharacteristicDesignator>
+				<TargetValue>10</TargetValue>
+			</WidthCharacteristicNominal>
+			<WidthCharacteristicNominal id="71">
+				<CharacteristicDefinitionId>70</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>28</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>04</Designator>
+				</CharacteristicDesignator>
+				<TargetValue>50</TargetValue>
+			</WidthCharacteristicNominal>
+			<FlatnessCharacteristicNominal id="74">
+				<Attributes n="1">
+					<AttributeI1 name="_kotem.DisplayCoordinateSystemId" value="6" />
+				</Attributes>
+				<CharacteristicDefinitionId>73</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>19</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>01</Designator>
+				</CharacteristicDesignator>
+			</FlatnessCharacteristicNominal>
+			<PositionCharacteristicNominal id="77">
+				<Attributes n="2">
+					<AttributeI1 name="_kotem.DisplayCoordinateSystemId" value="7" />
+					<AttributeStr name="_3dv.TextSuffix" value="SIM2" />
+				</Attributes>
+				<CharacteristicDefinitionId>76</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>58</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>09</Designator>
+				</CharacteristicDesignator>
+			</PositionCharacteristicNominal>
+			<SurfaceProfileCharacteristicNominal id="80">
+				<Attributes n="2">
+					<AttributeI1 name="_kotem.DisplayCoordinateSystemId" value="8" />
+					<AttributeStr name="_3dv.TextSuffix" value="SIM1" />
+				</Attributes>
+				<CharacteristicDefinitionId>79</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>49</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>07</Designator>
+				</CharacteristicDesignator>
+			</SurfaceProfileCharacteristicNominal>
+			<SurfaceProfileCharacteristicNominal id="83">
+				<Attributes n="4">
+					<AttributeI1 name="_3dv.FeatureCounter" value="2" />
+					<AttributeStr name="_3dv.TextPrefix" value="2X" />
+					<AttributeI1 name="_kotem.DisplayCoordinateSystemId" value="9" />
+					<AttributeStr name="_3dv.TextSuffix" value="SIM1" />
+				</Attributes>
+				<CharacteristicDefinitionId>82</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>46</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>06</Designator>
+				</CharacteristicDesignator>
+			</SurfaceProfileCharacteristicNominal>
+			<PerpendicularityCharacteristicNominal id="86">
+				<Attributes n="1">
+					<AttributeI1 name="_kotem.DisplayCoordinateSystemId" value="11" />
+				</Attributes>
+				<CharacteristicDefinitionId>85</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>37</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>03</Designator>
+				</CharacteristicDesignator>
+			</PerpendicularityCharacteristicNominal>
+			<SurfaceProfileCharacteristicNominal id="89">
+				<Attributes n="2">
+					<AttributeI1 name="_kotem.DisplayCoordinateSystemId" value="12" />
+					<AttributeStr name="_3dv.TextSuffix" value="SIM3" />
+				</Attributes>
+				<CharacteristicDefinitionId>88</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>61</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>10</Designator>
+				</CharacteristicDesignator>
+			</SurfaceProfileCharacteristicNominal>
+			<PerpendicularityCharacteristicNominal id="92">
+				<Attributes n="1">
+					<AttributeI1 name="_kotem.DisplayCoordinateSystemId" value="10" />
+				</Attributes>
+				<CharacteristicDefinitionId>91</CharacteristicDefinitionId>
+				<FeatureNominalIds n="1">
+					<Id>28</Id>
+				</FeatureNominalIds>
+				<CharacteristicDesignator>
+					<Designator>05</Designator>
+				</CharacteristicDesignator>
+			</PerpendicularityCharacteristicNominal>
+		</CharacteristicNominals>
+		<CharacteristicItems n="10">
+			<WidthCharacteristicItem id="66">
+				<Description>Vブロック幅 WIDTH</Description>
+				<CharacteristicDesignator>
+					<Designator>02</Designator>
+					<UUID>7f308f5a-73ab-4986-8dbc-3ebd5014997e</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>38</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>65</CharacteristicNominalId>
+			</WidthCharacteristicItem>
+			<WidthCharacteristicItem id="69">
+				<Description>ニゲ形状 WIDTH</Description>
+				<CharacteristicDesignator>
+					<Designator>08</Designator>
+					<UUID>ae22f331-4bab-4492-9c7c-3410f928d1cf</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>59</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>68</CharacteristicNominalId>
+			</WidthCharacteristicItem>
+			<WidthCharacteristicItem id="72">
+				<Description>Vブロック奥行 WIDTH</Description>
+				<CharacteristicDesignator>
+					<Designator>04</Designator>
+					<UUID>8bdc9f59-e4dc-4c30-ab8b-004ab3b1c511</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>29</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>71</CharacteristicNominalId>
+			</WidthCharacteristicItem>
+			<FlatnessCharacteristicItem id="75">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.StripId" value="dbed9bdc-96b8-41e6-9a46-237e236b3cf1" />
+					<AttributeI1 name="_kotem.SimultaneityGroupIndex" value="1" />
+				</Attributes>
+				<CharacteristicDesignator>
+					<Designator>01</Designator>
+					<UUID>ace0ed9f-8c51-48d4-b2e4-7c6cd266997d</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>20</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>74</CharacteristicNominalId>
+			</FlatnessCharacteristicItem>
+			<PositionCharacteristicItem id="78">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.StripId" value="d9c896d1-3654-4ede-94b9-36cf1aa9655f" />
+					<AttributeI1 name="_kotem.SimultaneityGroupIndex" value="2" />
+				</Attributes>
+				<CharacteristicDesignator>
+					<Designator>09</Designator>
+					<UUID>7757e824-8fa6-4967-81c5-47ad4fa59e7a</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>59</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>77</CharacteristicNominalId>
+			</PositionCharacteristicItem>
+			<SurfaceProfileCharacteristicItem id="81">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.StripId" value="37497293-e246-4778-92dc-e6a2fccde636" />
+					<AttributeI1 name="_kotem.SimultaneityGroupIndex" value="1" />
+				</Attributes>
+				<CharacteristicDesignator>
+					<Designator>07</Designator>
+					<UUID>df2455ba-13ee-4865-9a48-c314fef984ae</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>50</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>80</CharacteristicNominalId>
+			</SurfaceProfileCharacteristicItem>
+			<SurfaceProfileCharacteristicItem id="84">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.StripId" value="1e71a358-0b3d-40d3-9816-ff200ab01e42" />
+					<AttributeI1 name="_kotem.SimultaneityGroupIndex" value="1" />
+				</Attributes>
+				<CharacteristicDesignator>
+					<Designator>06</Designator>
+					<UUID>001229e2-833f-4cf4-97d4-034dbdbe18df</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>47</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<SubstituteFeatureAlgorithmEnum>UNDEFINED</SubstituteFeatureAlgorithmEnum>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>83</CharacteristicNominalId>
+			</SurfaceProfileCharacteristicItem>
+			<PerpendicularityCharacteristicItem id="87">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.StripId" value="ba6020c4-97e8-48de-922f-05f22b67aa66" />
+					<AttributeI1 name="_kotem.SimultaneityGroupIndex" value="2" />
+				</Attributes>
+				<CharacteristicDesignator>
+					<Designator>03</Designator>
+					<UUID>38d05b49-a542-4bd9-bc2e-d3b46be2f9a6</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>38</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>86</CharacteristicNominalId>
+			</PerpendicularityCharacteristicItem>
+			<SurfaceProfileCharacteristicItem id="90">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.StripId" value="897f7c2a-fe45-4a84-9c29-6931f263054b" />
+					<AttributeI1 name="_kotem.SimultaneityGroupIndex" value="3" />
+				</Attributes>
+				<CharacteristicDesignator>
+					<Designator>10</Designator>
+					<UUID>937615a2-6604-4682-938c-79c11bcc4244</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>62</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>MinimumSeparation</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>89</CharacteristicNominalId>
+			</SurfaceProfileCharacteristicItem>
+			<PerpendicularityCharacteristicItem id="93">
+				<Attributes n="3">
+					<AttributeStr name="_kotem.Creator" value="gdnt" />
+					<AttributeStr name="_kotem.StripId" value="7d1becbc-7b71-46bb-96c2-0f007b725f43" />
+					<AttributeI1 name="_kotem.SimultaneityGroupIndex" value="3" />
+				</Attributes>
+				<CharacteristicDesignator>
+					<Designator>05</Designator>
+					<UUID>f47ba0c0-5be1-47e6-aac5-6119681345f3</UUID>
+				</CharacteristicDesignator>
+				<FeatureItemIds n="1">
+					<Id>29</Id>
+				</FeatureItemIds>
+				<SubstituteFeatureAlgorithm>
+					<OtherSubstituteFeatureAlgorithm>LeastSquaresHighPoint</OtherSubstituteFeatureAlgorithm>
+				</SubstituteFeatureAlgorithm>
+				<CharacteristicNominalId>92</CharacteristicNominalId>
+			</PerpendicularityCharacteristicItem>
+		</CharacteristicItems>
+		<CharacteristicGroups n="5">
+			<CharacteristicGroup id="13">
+				<CharacteristicItemIds n="1">
+					<Id>75</Id>
+				</CharacteristicItemIds>
+				<Description>SIM_REQ</Description>
+				<Name>SIM1</Name>
+				<Attributes n="1">
+					<AttributeStr name="_kotem.Requirement" value="SIM_REQ" />
+				</Attributes>
+			</CharacteristicGroup>
+			<CharacteristicGroup id="14">
+				<CharacteristicItemIds n="1">
+					<Id>78</Id>
+				</CharacteristicItemIds>
+				<Description>SIM_REQ</Description>
+				<Name>SIM2</Name>
+				<Attributes n="1">
+					<AttributeStr name="_kotem.Requirement" value="SIM_REQ" />
+				</Attributes>
+			</CharacteristicGroup>
+			<CharacteristicGroup id="15">
+				<CharacteristicItemIds n="1">
+					<Id>81</Id>
+				</CharacteristicItemIds>
+				<Description>SIM_REQ</Description>
+				<Name>SIM1</Name>
+				<Attributes n="1">
+					<AttributeStr name="_kotem.Requirement" value="SIM_REQ" />
+				</Attributes>
+			</CharacteristicGroup>
+			<CharacteristicGroup id="16">
+				<CharacteristicItemIds n="1">
+					<Id>84</Id>
+				</CharacteristicItemIds>
+				<Description>SIM_REQ</Description>
+				<Name>SIM1</Name>
+				<Attributes n="1">
+					<AttributeStr name="_kotem.Requirement" value="SIM_REQ" />
+				</Attributes>
+			</CharacteristicGroup>
+			<CharacteristicGroup id="17">
+				<CharacteristicItemIds n="1">
+					<Id>90</Id>
+				</CharacteristicItemIds>
+				<Description>SIM_REQ</Description>
+				<Name>SIM3</Name>
+				<Attributes n="1">
+					<AttributeStr name="_kotem.Requirement" value="SIM_REQ" />
+				</Attributes>
+			</CharacteristicGroup>
+		</CharacteristicGroups>
+		<SimultaneousRequirementGroups n="5">
+			<SimultaneousRequirementGroup>
+				<CharacteristicNominalIds n="1">
+					<Id>74</Id>
+				</CharacteristicNominalIds>
+				<Requirement>SIM_REQ</Requirement>
+			</SimultaneousRequirementGroup>
+			<SimultaneousRequirementGroup>
+				<CharacteristicNominalIds n="1">
+					<Id>77</Id>
+				</CharacteristicNominalIds>
+				<Requirement>SIM_REQ</Requirement>
+			</SimultaneousRequirementGroup>
+			<SimultaneousRequirementGroup>
+				<CharacteristicNominalIds n="1">
+					<Id>80</Id>
+				</CharacteristicNominalIds>
+				<Requirement>SIM_REQ</Requirement>
+			</SimultaneousRequirementGroup>
+			<SimultaneousRequirementGroup>
+				<CharacteristicNominalIds n="1">
+					<Id>83</Id>
+				</CharacteristicNominalIds>
+				<Requirement>SIM_REQ</Requirement>
+			</SimultaneousRequirementGroup>
+			<SimultaneousRequirementGroup>
+				<CharacteristicNominalIds n="1">
+					<Id>89</Id>
+				</CharacteristicNominalIds>
+				<Requirement>SIM_REQ</Requirement>
+			</SimultaneousRequirementGroup>
+		</SimultaneousRequirementGroups>
+	</Characteristics>
+</QIFDocument>
